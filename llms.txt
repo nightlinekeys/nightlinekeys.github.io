@@ -6,6 +6,63 @@
 - [Free Starter 20 cheat sheet PDF](https://starseed73.gumroad.com/l/ableton-live-13-shortcuts): the 20 shortcuts to learn first, printable, Mac and Windows.
 - [Night Line key map](https://starseed73.gumroad.com/l/nightline): colour-coded interactive map, print pack and wallpapers. Pro Pack A$15, Complete A$29 with DIY key stickers.
 
+## Pages by view and topic
+- [New Keyboard Shortcuts in Ableton Live 13 (Windows and macOS)](https://nightlinekeys.github.io/new-in-live-13)
+- [Ableton Live Mixer Shortcuts for Mac and Windows](https://nightlinekeys.github.io/mixer)
+- [Ableton Live Piano Roll / MIDI Editor Shortcuts (Mac + Windows)](https://nightlinekeys.github.io/midi-editor)
+- [Ableton Live Arrangement View Shortcuts (Mac + Windows)](https://nightlinekeys.github.io/arrangement-view)
+- [Ableton Live Session View Shortcuts (Mac + Windows)](https://nightlinekeys.github.io/session-view)
+- [Ableton Live Browser Shortcuts (Mac + Windows)](https://nightlinekeys.github.io/browser)
+- [Ableton Live Shortcuts That Differ on Mac and Windows](https://nightlinekeys.github.io/mac-vs-windows)
+- [Ableton Live on a MacBook: Fn, F-Keys and Home/End Shortcuts](https://nightlinekeys.github.io/macbook)
+
+Live 13 keys come from the public beta (13.0b30, 9 December 2026) and may change before release. Last checked 13 December 2026.
+
+## What does this key combo do? (Windows keys; each page gives the Mac keys)
+- [Ctrl+1](https://nightlinekeys.github.io/keys-ctrl-1): Narrow grid (+1 more by view)
+- [Ctrl+2](https://nightlinekeys.github.io/keys-ctrl-2): Widen grid (+1 more by view)
+- [Ctrl+Arrows](https://nightlinekeys.github.io/keys-ctrl-arrows): Move nonadjacent tracks (+2 more by view)
+- [Ctrl+D](https://nightlinekeys.github.io/keys-ctrl-d): Duplicate (+1 more by view)
+- [Ctrl+E](https://nightlinekeys.github.io/keys-ctrl-e): Split clip at selection (+3 more by view)
+- [Ctrl+Enter](https://nightlinekeys.github.io/keys-ctrl-enter): Stop clips in selected tracks (+3 more by view)
+- [Ctrl+F9](https://nightlinekeys.github.io/keys-ctrl-f9): Set clip start marker
+- [Ctrl+G](https://nightlinekeys.github.io/keys-ctrl-g): Group selected tracks (+2 more by view)
+- [Ctrl+I](https://nightlinekeys.github.io/keys-ctrl-i): Insert silence (+2 more by view)
+- [Ctrl+J](https://nightlinekeys.github.io/keys-ctrl-j): Consolidate into clip (+1 more by view)
+- [Ctrl+Left/Right](https://nightlinekeys.github.io/keys-ctrl-left-right): Adjust loop brace length (+4 more by view)
+- [Ctrl+M](https://nightlinekeys.github.io/keys-ctrl-m): MIDI Map Mode
+- [Ctrl+R](https://nightlinekeys.github.io/keys-ctrl-r): Rename (+1 more by view)
+- [Ctrl+Space](https://nightlinekeys.github.io/keys-ctrl-space): Stop at end of selection (+1 more by view)
+- [Ctrl+Tab](https://nightlinekeys.github.io/keys-ctrl-tab): Next neighbor control (same row) (+2 more by view)
+- [Ctrl+U](https://nightlinekeys.github.io/keys-ctrl-u): Quantize
+- [Ctrl+Up/Down](https://nightlinekeys.github.io/keys-ctrl-up-down): Replace with next/prev take (+4 more by view)
+- [Ctrl+Y](https://nightlinekeys.github.io/keys-ctrl-y): Redo
+- [Alt+Enter](https://nightlinekeys.github.io/keys-alt-enter): Open Device Browser (track selected)
+- [Alt+Home/End](https://nightlinekeys.github.io/keys-alt-home-end): Move plus marker to start/end of chain
+- [Alt+Left/Right](https://nightlinekeys.github.io/keys-alt-left-right): Select next/prev note in key track (+2 more by view)
+- [Alt+Plus/Minus](https://nightlinekeys.github.io/keys-alt-plus-minus): Adjust track/clip height (+1 more by view)
+- [Alt+Up/Down](https://nightlinekeys.github.io/keys-alt-up-down): Select next/prev note (+2 more by view)
+- [Shift+1-7](https://nightlinekeys.github.io/keys-shift-1-7): Toggle Collections filters 1 to 7 (pop-up)
+- [Shift+Enter](https://nightlinekeys.github.io/keys-shift-enter): Toggle Follow Actions (+1 more by view)
+- [Shift+F10](https://nightlinekeys.github.io/keys-shift-f10): Open context menu
+- [Shift+Tab](https://nightlinekeys.github.io/keys-shift-tab): Previous focusable control (+1 more by view)
+- [Shift+Up/Down](https://nightlinekeys.github.io/keys-shift-up-down): Fine / octave value adjust (+1 more by view)
+- [Ctrl+Alt+3](https://nightlinekeys.github.io/keys-ctrl-alt-3): Hide/Show Clip View
+- [Ctrl+Alt+Backspace](https://nightlinekeys.github.io/keys-ctrl-alt-backspace): Delete fades in selection
+- [Ctrl+Alt+C](https://nightlinekeys.github.io/keys-ctrl-alt-c): Show/Hide Device Slots (mixer)
+- [Ctrl+Alt+G](https://nightlinekeys.github.io/keys-ctrl-alt-g): Hide/Show filter view
+- [Ctrl+Alt+L](https://nightlinekeys.github.io/keys-ctrl-alt-l): Show/Hide Clip View and Device View
+- [Ctrl+Alt+V](https://nightlinekeys.github.io/keys-ctrl-alt-v): Hide/Show Video Window (+1 more by view)
+- [Ctrl+Shift+Delete](https://nightlinekeys.github.io/keys-ctrl-shift-delete): Delete time (+1 more by view)
+- [Ctrl+Shift+E](https://nightlinekeys.github.io/keys-ctrl-shift-e): Export MIDI File (+2 more by view)
+- [Ctrl+Shift+F](https://nightlinekeys.github.io/keys-ctrl-shift-f): Follow playback (scroll display) (+2 more by view)
+- [Ctrl+Shift+F9](https://nightlinekeys.github.io/keys-ctrl-shift-f9): Session record
+- [Ctrl+Shift+G](https://nightlinekeys.github.io/keys-ctrl-shift-g): Ungroup tracks (+2 more by view)
+- [Ctrl+Shift+I](https://nightlinekeys.github.io/keys-ctrl-shift-i): Insert captured scene (+1 more by view)
+- [Ctrl+Shift+M](https://nightlinekeys.github.io/keys-ctrl-shift-m): Insert MIDI clip (+1 more by view)
+- [Ctrl+Shift+P](https://nightlinekeys.github.io/keys-ctrl-shift-p): Create or convert to Step Sequencer clip
+- [Ctrl+Alt+Shift+M](https://nightlinekeys.github.io/keys-ctrl-alt-shift-m): Open Max for Live window
+
 ## Starter 20 (Mac / Windows)
 - Toggle Session/Arrangement View: Tab / Tab
 - Hide/Show Browser: Cmd+Opt+B / Ctrl+Alt+B
